@@ -4,5 +4,10 @@ Is a simple, easy-to-use, and powerful graphing library for JavaScript. It is a 
 ## Next Features
 
 - [ ] Add more types of graphs
+    - [ ] Line Graph
+    - [ ] Pie Chart
+    - [ ] Scatter Plot
+    - [ ] Area Chart
+    - [ ] Waterfall Chart
 - [ ] Add more customization options
 - [ ] Clean the code
