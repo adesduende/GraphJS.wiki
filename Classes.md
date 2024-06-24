@@ -1,4 +1,4 @@
-# Classes
+
 There are some classes that are usedin the project. Every class has a specific graph design. The classes are:
 
 ## GrahpVerticalBar
